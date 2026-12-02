@@ -1,12 +1,10 @@
 📊 **TLD Data Update Report**
 
-🕐 **Update Time**: 2026-11-25 02:20:01 UTC
+🕐 **Update Time**: 2026-12-02 02:23:06 UTC
 
 📈 **Total TLDs**: 1435
 
-🗑️ **Removed TLDs**:
-  - .xihuan
-
+✅ **No TLD changes, data refreshed**
 
 🔄 **Data Source**: [IANA Root Zone Database](https://www.iana.org/domains/root/db/)
 🤖 **Auto-updated**: GitHub Actions
