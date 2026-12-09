@@ -1,6 +1,6 @@
 📊 **TLD Data Update Report**
 
-🕐 **Update Time**: 2026-12-02 02:23:06 UTC
+🕐 **Update Time**: 2026-12-09 02:19:11 UTC
 
 📈 **Total TLDs**: 1435
 

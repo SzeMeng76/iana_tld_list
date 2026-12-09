@@ -126,7 +126,7 @@
     "tldType": "gTLD",
     "nic": "http://nic.accountant",
     "whois": "whois.nic.accountant",
-    "lastUpdate": "2024-05-11",
+    "lastUpdate": "2026-11-30",
     "registration": "NULL"
   },
   ".accountants": {
@@ -896,7 +896,7 @@
     "tldType": "gTLD",
     "nic": "https://domains.axa/",
     "whois": "-",
-    "lastUpdate": "2024-05-11",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".az": {
@@ -1046,7 +1046,7 @@
     "tldType": "gTLD",
     "nic": "http://www.mlb.com",
     "whois": "whois.nic.baseball",
-    "lastUpdate": "2024-05-11",
+    "lastUpdate": "2026-11-30",
     "registration": "NULL"
   },
   ".basketball": {
@@ -1296,7 +1296,7 @@
     "tldType": "gTLD",
     "nic": "http://nic.bid",
     "whois": "whois.nic.bid",
-    "lastUpdate": "2024-05-11",
+    "lastUpdate": "2026-11-30",
     "registration": "NULL"
   },
   ".bike": {
@@ -1645,8 +1645,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.bridgestone.com/",
-    "whois": "whois.nic.bridgestone",
-    "lastUpdate": "2023-06-22",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".broadway": {
@@ -1675,8 +1675,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.brother.com/",
-    "whois": "whois.nic.brother",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".brussels": {
@@ -1796,7 +1796,7 @@
     "tldType": "ccTLD",
     "nic": "http://www.belizenic.bz",
     "whois": "-",
-    "lastUpdate": "2026-11-02",
+    "lastUpdate": "2026-11-28",
     "registration": "NULL"
   },
   ".bzh": {
@@ -1905,8 +1905,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://nic.canon",
-    "whois": "whois.nic.canon",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".capetown": {
@@ -3025,8 +3025,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmoregistry.com/en/",
-    "whois": "whois.nic.gmo",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".day": {
@@ -3286,7 +3286,7 @@
     "tldType": "gTLD",
     "nic": "https://www.discover.com/",
     "whois": "whois.nic.discover",
-    "lastUpdate": "2025-05-29",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".dish": {
@@ -3345,8 +3345,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmoregistry.com/",
-    "whois": "whois.nic.dnp",
-    "lastUpdate": "2019-08-28",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".do": {
@@ -3655,8 +3655,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.epson.com",
-    "whois": "whois.nic.epson",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".equipment": {
@@ -3706,7 +3706,7 @@
     "tldType": "ccTLD",
     "nic": "http://www.nic.es/",
     "whois": "whois.nic.es",
-    "lastUpdate": "2026-10-26",
+    "lastUpdate": "2026-11-24",
     "registration": "NULL"
   },
   ".esq": {
@@ -4065,8 +4065,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.firestone.com/",
-    "whois": "whois.nic.firestone",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".firmdale": {
@@ -4385,8 +4385,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmoregistry.com/en/",
-    "whois": "whois.nic.gmo",
-    "lastUpdate": "2023-06-12",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".fun": {
@@ -4636,7 +4636,7 @@
     "tldType": "ccTLD",
     "nic": "https://www.dom-enic.com",
     "whois": "whois.mediaserv.net",
-    "lastUpdate": "2021-10-18",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".gg": {
@@ -4805,8 +4805,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmoregistry.com/en/",
-    "whois": "whois.nic.gmo",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".gmx": {
@@ -4855,8 +4855,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://nic.goldpoint",
-    "whois": "whois.nic.goldpoint",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".golf": {
@@ -5265,8 +5265,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmoregistry.com/en/",
-    "whois": "whois.nic.gmo",
-    "lastUpdate": "2023-06-12",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".hitachi": {
@@ -5275,8 +5275,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmoregistry.com/en/",
-    "whois": "whois.nic.gmo",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".hiv": {
@@ -5405,8 +5405,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://honda.com",
-    "whois": "whois.nic.honda",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".horse": {
@@ -5565,8 +5565,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.hyundai.com",
-    "whois": "whois.nic.hyundai",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".ibm": {
@@ -5726,7 +5726,7 @@
     "tldType": "ccTLD",
     "nic": "https://registry.in",
     "whois": "whois.nixiregistry.in",
-    "lastUpdate": "2026-10-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".inc": {
@@ -5755,8 +5755,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmoregistry.com/en/",
-    "whois": "whois.nic.gmo",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".info": {
@@ -6005,8 +6005,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://nic.jcb",
-    "whois": "whois.nic.gmo",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".je": {
@@ -6205,8 +6205,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://nic.kddi",
-    "whois": "whois.nic.kddi",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".ke": {
@@ -6285,8 +6285,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.kia.com",
-    "whois": "whois.nic.kia",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".kids": {
@@ -6485,8 +6485,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://nic.kyoto",
-    "whois": "whois.nic.kyoto",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".kz": {
@@ -6715,8 +6715,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://lexus.jp/",
-    "whois": "whois.nic.lexus",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".lgbt": {
@@ -6965,8 +6965,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://nic.lotte",
-    "whois": "whois.nic.lotte",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".lotto": {
@@ -7056,7 +7056,7 @@
     "tldType": "gTLD",
     "nic": "http://www.internetx.info",
     "whois": "whois.nic.ltda",
-    "lastUpdate": "2023-08-03",
+    "lastUpdate": "2026-11-28",
     "registration": "NULL"
   },
   ".lu": {
@@ -7935,8 +7935,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmo-registry.com/en/",
-    "whois": "whois.nic.nagoya",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".name": {
@@ -7995,8 +7995,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.nec.com/",
-    "whois": "whois.nic.nec",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".net": {
@@ -8086,7 +8086,7 @@
     "tldType": "gTLD",
     "nic": "NULL",
     "whois": "whois.nic.nextdirect",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".nexus": {
@@ -8145,8 +8145,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmo-registry.com/en/",
-    "whois": "whois.nic.nhk",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".ni": {
@@ -8165,8 +8165,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://nic.nico",
-    "whois": "whois.nic.nico",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".nike": {
@@ -8186,7 +8186,7 @@
     "tldType": "gTLD",
     "nic": "http://www.nikon.com",
     "whois": "whois.nic.nikon",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".ninja": {
@@ -8205,8 +8205,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmoregistry.com/en/",
-    "whois": "whois.nic.gmo",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".nissay": {
@@ -8216,7 +8216,7 @@
     "tldType": "gTLD",
     "nic": "http://www.nissay.co.jp/english/",
     "whois": "whois.nic.nissay",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".nl": {
@@ -8286,7 +8286,7 @@
     "tldType": "gTLD",
     "nic": "https://www.pccw.com/",
     "whois": "whois.nic.nowtv",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".np": {
@@ -8336,7 +8336,7 @@
     "tldType": "gTLD",
     "nic": "https://group.ntt/en/dotntt/",
     "whois": "whois.nic.ntt",
-    "lastUpdate": "2025-12-11",
+    "lastUpdate": "2026-11-30",
     "registration": "NULL"
   },
   ".nu": {
@@ -8376,7 +8376,7 @@
     "tldType": "gTLD",
     "nic": "NULL",
     "whois": "whois.nic.obi",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".observer": {
@@ -8405,8 +8405,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmo-registry.com/en/",
-    "whois": "whois.nic.okinawa",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".olayan": {
@@ -8536,7 +8536,7 @@
     "tldType": "gTLD",
     "nic": "NULL",
     "whois": "whois.nic.orange",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".org": {
@@ -8566,7 +8566,7 @@
     "tldType": "gTLD",
     "nic": "http://elcompanies.com/Pages/Homepage.aspx",
     "whois": "whois.nic.origins",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".osaka": {
@@ -8585,8 +8585,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmoregistry.com/en/",
-    "whois": "whois.nic.otsuka",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".ott": {
@@ -8706,7 +8706,7 @@
     "tldType": "gTLD",
     "nic": "https://www.pccw.com/",
     "whois": "whois.nic.pccw",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".pe": {
@@ -8866,7 +8866,7 @@
     "tldType": "gTLD",
     "nic": "NULL",
     "whois": "whois.nic.pictet",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".pictures": {
@@ -8985,8 +8985,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.playstation.com",
-    "whois": "whois.nic.playstation",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".plumbing": {
@@ -9036,7 +9036,7 @@
     "tldType": "gTLD",
     "nic": "http://www.pnc.com",
     "whois": "whois.nic.pnc",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".pohl": {
@@ -9086,7 +9086,7 @@
     "tldType": "gTLD",
     "nic": "http://www.upu.int",
     "whois": "whois.nic.post",
-    "lastUpdate": "2025-05-15",
+    "lastUpdate": "2026-11-30",
     "registration": "NULL"
   },
   ".pr": {
@@ -9096,7 +9096,7 @@
     "tldType": "ccTLD",
     "nic": "http://www.nic.pr",
     "whois": "whois.identitydigital.services",
-    "lastUpdate": "2026-11-18",
+    "lastUpdate": "2026-11-28",
     "registration": "NULL"
   },
   ".praxi": {
@@ -9176,7 +9176,7 @@
     "tldType": "gTLD",
     "nic": "http://www.progressive.com",
     "whois": "whois.nic.progressive",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".promo": {
@@ -9286,7 +9286,7 @@
     "tldType": "gTLD",
     "nic": "http://pwc.com",
     "whois": "whois.nic.pwc",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".py": {
@@ -9436,7 +9436,7 @@
     "tldType": "gTLD",
     "nic": "http://www.travelers.com",
     "whois": "whois.nic.redumbrella",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".rehab": {
@@ -9596,7 +9596,7 @@
     "tldType": "gTLD",
     "nic": "NULL",
     "whois": "whois.nic.rexroth",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".rich": {
@@ -9616,7 +9616,7 @@
     "tldType": "gTLD",
     "nic": "https://www.pccw.com/",
     "whois": "whois.nic.richardli",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".ricoh": {
@@ -9625,8 +9625,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.ricoh.com",
-    "whois": "whois.nic.ricoh",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".ril": {
@@ -9696,7 +9696,7 @@
     "tldType": "gTLD",
     "nic": "http://www.rogers.com/consumer/home",
     "whois": "whois.nic.rogers",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".room": {
@@ -9786,7 +9786,7 @@
     "tldType": "gTLD",
     "nic": "NULL",
     "whois": "whois.nic.rwe",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".ryukyu": {
@@ -9795,8 +9795,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmo-registry.com/en/",
-    "whois": "whois.nic.ryukyu",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".sa": {
@@ -9846,7 +9846,7 @@
     "tldType": "gTLD",
     "nic": "https://dot-sakura.sakura.ad.jp/",
     "whois": "whois.nic.sakura",
-    "lastUpdate": "2025-12-03",
+    "lastUpdate": "2026-11-30",
     "registration": "NULL"
   },
   ".sale": {
@@ -9916,7 +9916,7 @@
     "tldType": "gTLD",
     "nic": "NULL",
     "whois": "whois.nic.sanofi",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".sap": {
@@ -9966,7 +9966,7 @@
     "tldType": "gTLD",
     "nic": "http://nic.saxo",
     "whois": "whois.nic.saxo",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".sb": {
@@ -10186,7 +10186,7 @@
     "tldType": "gTLD",
     "nic": "http://sener.es",
     "whois": "whois.nic.rwe",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".services": {
@@ -10276,7 +10276,7 @@
     "tldType": "gTLD",
     "nic": "http://www.shangri-la.com/",
     "whois": "whois.nic.shangrila",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".sharp": {
@@ -10285,8 +10285,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmoregistry.com/en/",
-    "whois": "whois.nic.gmo",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".shell": {
@@ -10335,8 +10335,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmoregistry.com/en/",
-    "whois": "whois.nic.shop",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".shopping": {
@@ -10585,8 +10585,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://softbank.com/",
-    "whois": "whois.nic.softbank",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".software": {
@@ -10645,8 +10645,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.sony.com",
-    "whois": "whois.nic.sony",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".soy": {
@@ -10716,7 +10716,7 @@
     "tldType": "gTLD",
     "nic": "http://www.internetx.info",
     "whois": "whois.nic.srl",
-    "lastUpdate": "2023-08-03",
+    "lastUpdate": "2026-11-28",
     "registration": "NULL"
   },
   ".ss": {
@@ -10816,7 +10816,7 @@
     "tldType": "gTLD",
     "nic": "http://www.stockholm.se/",
     "whois": "whois.nic.stockholm",
-    "lastUpdate": "2025-08-27",
+    "lastUpdate": "2026-11-28",
     "registration": "NULL"
   },
   ".storage": {
@@ -10955,8 +10955,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmo-registry.com/en/",
-    "whois": "whois.nic.suzuki",
-    "lastUpdate": "2019-08-27",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".sv": {
@@ -11076,7 +11076,7 @@
     "tldType": "gTLD",
     "nic": "http://www.alibabagroup.com",
     "whois": "whois.nic.taobao",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".target": {
@@ -11096,7 +11096,7 @@
     "tldType": "gTLD",
     "nic": "NULL",
     "whois": "whois.nic.tatamotors",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".tatar": {
@@ -11226,7 +11226,7 @@
     "tldType": "gTLD",
     "nic": "http://www.temasek.com.sg/nictemasek",
     "whois": "whois.nic.temasek",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".tennis": {
@@ -11286,7 +11286,7 @@
     "tldType": "gTLD",
     "nic": "http://www.homedepot.com",
     "whois": "whois.nic.thd",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".theater": {
@@ -11316,7 +11316,7 @@
     "tldType": "gTLD",
     "nic": "http://tiaa.org",
     "whois": "whois.nic.tiaa",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".tickets": {
@@ -11446,7 +11446,7 @@
     "tldType": "gTLD",
     "nic": "http://www.alibabagroup.com",
     "whois": "whois.nic.tmall",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".tn": {
@@ -11485,8 +11485,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmo-registry.com/en/",
-    "whois": "whois.nic.tokyo",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".tools": {
@@ -11515,8 +11515,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.toray.com",
-    "whois": "whois.nic.toray",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".toshiba": {
@@ -11525,8 +11525,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://nic.toshiba",
-    "whois": "whois.nic.toshiba",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".total": {
@@ -11565,8 +11565,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://toyota.jp/",
-    "whois": "whois.nic.toyota",
-    "lastUpdate": "2023-06-20",
+    "whois": "-",
+    "lastUpdate": "2026-12-01",
     "registration": "NULL"
   },
   ".toys": {
@@ -11636,7 +11636,7 @@
     "tldType": "gTLD",
     "nic": "http://www.travelers.com",
     "whois": "whois.nic.travelers",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".travelersinsurance": {
@@ -11646,7 +11646,7 @@
     "tldType": "gTLD",
     "nic": "http://www.travelers.com",
     "whois": "whois.nic.travelersinsurance",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".trust": {
@@ -11666,7 +11666,7 @@
     "tldType": "gTLD",
     "nic": "http://www.travelers.com",
     "whois": "whois.nic.trv",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".tt": {
@@ -11776,7 +11776,7 @@
     "tldType": "gTLD",
     "nic": "http://www.ubank.com.au/",
     "whois": "whois.nic.ubank",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".ubs": {
@@ -11786,7 +11786,7 @@
     "tldType": "gTLD",
     "nic": "NULL",
     "whois": "whois.nic.ubs",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".ug": {
@@ -11856,7 +11856,7 @@
     "tldType": "gTLD",
     "nic": "http://www.ups.com",
     "whois": "whois.nic.ups",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".us": {
@@ -11926,7 +11926,7 @@
     "tldType": "gTLD",
     "nic": "http://vanguard.com",
     "whois": "whois.nic.vanguard",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".vc": {
@@ -12046,7 +12046,7 @@
     "tldType": "gTLD",
     "nic": "http://www.vig.com",
     "whois": "whois.nic.vig",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".viking": {
@@ -12056,7 +12056,7 @@
     "tldType": "gTLD",
     "nic": "http://www.vikingrivercruises.com/",
     "whois": "whois.nic.viking",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".villas": {
@@ -12106,7 +12106,7 @@
     "tldType": "gTLD",
     "nic": "http://visa.com",
     "whois": "whois.nic.visa",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".vision": {
@@ -12176,7 +12176,7 @@
     "tldType": "gTLD",
     "nic": "NULL",
     "whois": "whois.nic.volvo",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".vote": {
@@ -12396,7 +12396,7 @@
     "tldType": "gTLD",
     "nic": "http://weir.co.uk/",
     "whois": "whois.nic.weir",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".wf": {
@@ -12806,7 +12806,7 @@
     "tldType": "gTLD",
     "nic": "http://www.shangri-la.com/",
     "whois": "whois.nic.xn--5su34j936bgsg",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".网站": {
@@ -12966,7 +12966,7 @@
     "tldType": "gTLD",
     "nic": "http://www.temasek.com.sg/nicdan4ma3xi1",
     "whois": "whois.nic.xn--b4w605ferd",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".ファッション": {
@@ -13226,7 +13226,7 @@
     "tldType": "gTLD",
     "nic": "https://www.pccw.com/",
     "whois": "whois.nic.xn--fzys8d69uvgm",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".购物": {
@@ -14016,7 +14016,7 @@
     "tldType": "gTLD",
     "nic": "http://www.kerryprops.com",
     "whois": "whois.nic.xn--w4r85el8fhu5dnra",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".嘉里": {
@@ -14026,7 +14026,7 @@
     "tldType": "gTLD",
     "nic": "http://www.kerryprops.com",
     "whois": "whois.nic.xn--w4rs40l",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".مصر": {
@@ -14156,7 +14156,7 @@
     "tldType": "gTLD",
     "nic": "http://nic.yahoo",
     "whois": "whois.nic.yahoo",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".yamaxun": {
@@ -14195,8 +14195,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmoregistry.com/en/",
-    "whois": "whois.nic.gmo",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".yoga": {
@@ -14215,8 +14215,8 @@
     "isIDN": "False",
     "tldType": "gTLD",
     "nic": "http://www.gmo-registry.com/en/",
-    "whois": "whois.nic.yokohama",
-    "lastUpdate": "2019-08-20",
+    "whois": "-",
+    "lastUpdate": "2026-11-25",
     "registration": "NULL"
   },
   ".you": {
