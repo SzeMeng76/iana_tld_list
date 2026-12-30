@@ -16,7 +16,7 @@
     "tldType": "gTLD",
     "nic": "NULL",
     "whois": "whois.nic.aarp",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-12-17",
     "registration": "NULL"
   },
   ".abb": {
@@ -66,7 +66,7 @@
     "tldType": "gTLD",
     "nic": "http://www.able.co.jp",
     "whois": "-",
-    "lastUpdate": "2026-11-17",
+    "lastUpdate": "2026-12-18",
     "registration": "NULL"
   },
   ".abogado": {
@@ -126,7 +126,7 @@
     "tldType": "gTLD",
     "nic": "http://nic.accountant",
     "whois": "whois.nic.accountant",
-    "lastUpdate": "2026-11-30",
+    "lastUpdate": "2026-12-21",
     "registration": "NULL"
   },
   ".accountants": {
@@ -456,7 +456,7 @@
     "tldType": "gTLD",
     "nic": "https://www.americanexpress.com",
     "whois": "-",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-12-22",
     "registration": "NULL"
   },
   ".americanfamily": {
@@ -476,7 +476,7 @@
     "tldType": "gTLD",
     "nic": "https://www.americanexpress.com",
     "whois": "-",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-12-22",
     "registration": "NULL"
   },
   ".amfam": {
@@ -826,7 +826,7 @@
     "tldType": "gTLD",
     "nic": "https://auspost.com.au",
     "whois": "whois.nic.auspost",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-12-22",
     "registration": "NULL"
   },
   ".author": {
@@ -976,7 +976,7 @@
     "tldType": "gTLD",
     "nic": "https://www.ftld.com/",
     "whois": "whois.nic.bank",
-    "lastUpdate": "2026-11-13",
+    "lastUpdate": "2026-12-16",
     "registration": "NULL"
   },
   ".bar": {
@@ -1266,7 +1266,7 @@
     "tldType": "gTLD",
     "nic": "http://www.bharti.com/wps/wcm/connect/BhartiPortal/Bharti/home",
     "whois": "whois.nic.bharti",
-    "lastUpdate": "2026-12-15",
+    "lastUpdate": "2026-12-18",
     "registration": "NULL"
   },
   ".bi": {
@@ -1296,7 +1296,7 @@
     "tldType": "gTLD",
     "nic": "http://nic.bid",
     "whois": "whois.nic.bid",
-    "lastUpdate": "2026-11-30",
+    "lastUpdate": "2026-12-21",
     "registration": "NULL"
   },
   ".bike": {
@@ -1936,7 +1936,7 @@
     "tldType": "gTLD",
     "nic": "http://www.capitalone.com",
     "whois": "whois.nic.capitalone",
-    "lastUpdate": "2026-11-19",
+    "lastUpdate": "2026-12-22",
     "registration": "NULL"
   },
   ".car": {
@@ -1956,7 +1956,7 @@
     "tldType": "gTLD",
     "nic": "http://www.caravan.com",
     "whois": "-",
-    "lastUpdate": "2026-11-20",
+    "lastUpdate": "2026-12-22",
     "registration": "NULL"
   },
   ".cards": {
@@ -2076,7 +2076,7 @@
     "tldType": "gTLD",
     "nic": "http://www.pccs.va",
     "whois": "whois.nic.catholic",
-    "lastUpdate": "2026-11-17",
+    "lastUpdate": "2026-12-16",
     "registration": "NULL"
   },
   ".cba": {
@@ -2106,7 +2106,7 @@
     "tldType": "gTLD",
     "nic": "http://cbre.com",
     "whois": "-",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-12-22",
     "registration": "NULL"
   },
   ".cc": {
@@ -4516,7 +4516,7 @@
     "tldType": "gTLD",
     "nic": "http://www.gap.com",
     "whois": "-",
-    "lastUpdate": "2024-05-11",
+    "lastUpdate": "2026-12-15",
     "registration": "NULL"
   },
   ".garden": {
@@ -5296,7 +5296,7 @@
     "tldType": "ccTLD",
     "nic": "http://www.hkirc.hk",
     "whois": "whois.hkirc.hk",
-    "lastUpdate": "2026-01-07",
+    "lastUpdate": "2026-12-18",
     "registration": "NULL"
   },
   ".hkt": {
@@ -7036,7 +7036,7 @@
     "tldType": "ccTLD",
     "nic": "http://www.domreg.lt",
     "whois": "whois.domreg.lt",
-    "lastUpdate": "2026-05-01",
+    "lastUpdate": "2026-12-17",
     "registration": "NULL"
   },
   ".ltd": {
@@ -7826,7 +7826,7 @@
     "tldType": "gTLD",
     "nic": "http://nic.mtr",
     "whois": "whois.nic.mtr",
-    "lastUpdate": "2025-12-19",
+    "lastUpdate": "2026-12-18",
     "registration": "NULL"
   },
   ".mu": {
@@ -8316,7 +8316,7 @@
     "tldType": "gTLD",
     "nic": "http://contact.nra.org/contact-us.aspx",
     "whois": "whois.nic.nra",
-    "lastUpdate": "2025-12-23",
+    "lastUpdate": "2026-12-18",
     "registration": "NULL"
   },
   ".nrw": {
@@ -10674,9 +10674,9 @@
     "dm": ".space",
     "isIDN": "False",
     "tldType": "gTLD",
-    "nic": "https://radix.website/",
+    "nic": "https://www.squarespace.com/",
     "whois": "whois.nic.space",
-    "lastUpdate": "2026-04-21",
+    "lastUpdate": "2026-12-17",
     "registration": "NULL"
   },
   ".sport": {
@@ -10764,9 +10764,9 @@
     "dm": ".star",
     "isIDN": "False",
     "tldType": "gTLD",
-    "nic": "http://www.startv.com",
+    "nic": "https://www.jiostar.com/",
     "whois": "whois.nic.star",
-    "lastUpdate": "2026-12-09",
+    "lastUpdate": "2026-12-21",
     "registration": "NULL"
   },
   ".statebank": {
@@ -12866,7 +12866,7 @@
     "tldType": "gTLD",
     "nic": "http://www.pccs.va",
     "whois": "whois.nic.xn--80aqecdr1a",
-    "lastUpdate": "2026-11-17",
+    "lastUpdate": "2026-12-16",
     "registration": "NULL"
   },
   ".онлайн": {
@@ -13366,7 +13366,7 @@
     "tldType": "ccTLD",
     "nic": "http://www.hkirc.hk",
     "whois": "whois.hkirc.hk",
-    "lastUpdate": "2026-01-07",
+    "lastUpdate": "2026-12-18",
     "registration": "NULL"
   },
   ".亚马逊": {
@@ -13616,7 +13616,7 @@
     "tldType": "gTLD",
     "nic": "http://www.pccs.va",
     "whois": "whois.nic.xn--mgbi4ecexp",
-    "lastUpdate": "2026-11-17",
+    "lastUpdate": "2026-12-16",
     "registration": "NULL"
   },
   ".سودان": {
@@ -13956,7 +13956,7 @@
     "tldType": "gTLD",
     "nic": "http://www.pccs.va",
     "whois": "whois.nic.xn--tiq49xqyj",
-    "lastUpdate": "2026-11-17",
+    "lastUpdate": "2026-12-16",
     "registration": "NULL"
   },
   ".游戏": {

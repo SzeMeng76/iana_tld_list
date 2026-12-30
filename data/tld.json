@@ -246,7 +246,7 @@
     "tldType": "gTLD",
     "nic": "http://nic.afl",
     "whois": "whois.nic.afl",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-12-22",
     "registration": "NULL"
   },
   ".africa": {
@@ -336,7 +336,7 @@
     "tldType": "gTLD",
     "nic": "http://www.airtel.in",
     "whois": "whois.nic.airtel",
-    "lastUpdate": "2026-12-15",
+    "lastUpdate": "2026-12-23",
     "registration": "NULL"
   },
   ".akdn": {
@@ -546,7 +546,7 @@
     "tldType": "gTLD",
     "nic": "http://www.anz.com/",
     "whois": "whois.nic.anz",
-    "lastUpdate": "2026-11-12",
+    "lastUpdate": "2026-12-22",
     "registration": "NULL"
   },
   ".ao": {
@@ -776,7 +776,7 @@
     "tldType": "ccTLD",
     "nic": "https://www.auda.org.au/domains/au-domains/",
     "whois": "whois.auda.org.au",
-    "lastUpdate": "2026-09-08",
+    "lastUpdate": "2026-12-23",
     "registration": "NULL"
   },
   ".auction": {
@@ -1145,8 +1145,8 @@
     "isIDN": "False",
     "tldType": "ccTLD",
     "nic": "https://bdia.btcl.com.bd/",
-    "whois": "-",
-    "lastUpdate": "2025-09-01",
+    "whois": "whois.btcl.net.bd",
+    "lastUpdate": "2026-12-23",
     "registration": "NULL"
   },
   ".be": {
@@ -1296,7 +1296,7 @@
     "tldType": "gTLD",
     "nic": "http://nic.bid",
     "whois": "whois.nic.bid",
-    "lastUpdate": "2026-12-21",
+    "lastUpdate": "2026-12-24",
     "registration": "NULL"
   },
   ".bike": {
@@ -1386,7 +1386,7 @@
     "tldType": "gTLD",
     "nic": "http://www.dish.com/",
     "whois": "whois.nic.blockbuster",
-    "lastUpdate": "2026-12-11",
+    "lastUpdate": "2026-12-29",
     "registration": "NULL"
   },
   ".blog": {
@@ -2996,7 +2996,7 @@
     "tldType": "gTLD",
     "nic": "https://www.dish.com/",
     "whois": "whois.nic.data",
-    "lastUpdate": "2026-12-11",
+    "lastUpdate": "2026-12-29",
     "registration": "NULL"
   },
   ".date": {
@@ -3296,7 +3296,7 @@
     "tldType": "gTLD",
     "nic": "http://www.dish.com/",
     "whois": "whois.nic.dish",
-    "lastUpdate": "2026-12-11",
+    "lastUpdate": "2026-12-29",
     "registration": "NULL"
   },
   ".diy": {
@@ -3406,7 +3406,7 @@
     "tldType": "gTLD",
     "nic": "http://www.dish.com",
     "whois": "whois.nic.dot",
-    "lastUpdate": "2026-12-11",
+    "lastUpdate": "2026-12-29",
     "registration": "NULL"
   },
   ".download": {
@@ -3436,7 +3436,7 @@
     "tldType": "gTLD",
     "nic": "http://www.dish.com",
     "whois": "whois.nic.dtv",
-    "lastUpdate": "2026-12-11",
+    "lastUpdate": "2026-12-29",
     "registration": "NULL"
   },
   ".dubai": {
@@ -3486,7 +3486,7 @@
     "tldType": "gTLD",
     "nic": "http://www.echostar.com",
     "whois": "whois.nic.dvr",
-    "lastUpdate": "2026-12-11",
+    "lastUpdate": "2026-12-29",
     "registration": "NULL"
   },
   ".dz": {
@@ -6596,7 +6596,7 @@
     "tldType": "gTLD",
     "nic": "http://www.dish.com/",
     "whois": "whois.nic.latino",
-    "lastUpdate": "2026-12-11",
+    "lastUpdate": "2026-12-29",
     "registration": "NULL"
   },
   ".latrobe": {
@@ -6656,7 +6656,7 @@
     "tldType": "gTLD",
     "nic": "https://www.lds.org",
     "whois": "whois.nic.lds",
-    "lastUpdate": "2026-12-09",
+    "lastUpdate": "2026-12-24",
     "registration": "NULL"
   },
   ".lease": {
@@ -7606,7 +7606,7 @@
     "tldType": "gTLD",
     "nic": "https://www.dish.com/",
     "whois": "whois.nic.mobile",
-    "lastUpdate": "2026-12-11",
+    "lastUpdate": "2026-12-29",
     "registration": "NULL"
   },
   ".moda": {
@@ -7686,7 +7686,7 @@
     "tldType": "gTLD",
     "nic": "http://www.mormon.org",
     "whois": "whois.nic.mormon",
-    "lastUpdate": "2026-12-09",
+    "lastUpdate": "2026-12-24",
     "registration": "NULL"
   },
   ".mortgage": {
@@ -8436,7 +8436,7 @@
     "tldType": "gTLD",
     "nic": "http://www.dish.com",
     "whois": "whois.nic.ollo",
-    "lastUpdate": "2026-12-11",
+    "lastUpdate": "2026-12-29",
     "registration": "NULL"
   },
   ".om": {
@@ -8596,7 +8596,7 @@
     "tldType": "gTLD",
     "nic": "http://www.dish.com",
     "whois": "whois.nic.ott",
-    "lastUpdate": "2026-12-11",
+    "lastUpdate": "2026-12-29",
     "registration": "NULL"
   },
   ".ovh": {
@@ -8806,7 +8806,7 @@
     "tldType": "gTLD",
     "nic": "https://www.dish.com/",
     "whois": "whois.nic.phone",
-    "lastUpdate": "2026-12-11",
+    "lastUpdate": "2026-12-29",
     "registration": "NULL"
   },
   ".photo": {
@@ -10496,7 +10496,7 @@
     "tldType": "gTLD",
     "nic": "http://www.echostar.com/",
     "whois": "whois.nic.sling",
-    "lastUpdate": "2026-12-11",
+    "lastUpdate": "2026-12-29",
     "registration": "NULL"
   },
   ".sm": {
